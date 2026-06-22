@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SkillSphere AI",
+  "description": "An AI-powered super app combining Secure Auth, Social Sharing Feed, Gemini AI Pro Hub, YouTube Automation, and AI Workshop Funnels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
